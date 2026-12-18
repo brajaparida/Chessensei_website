@@ -113,7 +113,19 @@ section.page-section{padding:80px 5%;}
 .register-btn:hover{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--green-dark);transform:translateY(-2px);}
 .register-btn.disabled{background:var(--light-gray);color:var(--gray);box-shadow:none;cursor:default;pointer-events:none;}
 @media(max-width:680px){
-  .club-table th:nth-child(3),.club-table td:nth-child(3){display:none;}
+  /* Keep all four columns visible on mobile, including Registered count. */
+  .club-table{table-layout:fixed;width:100%;}
+  .club-table th,.club-table td{padding:10px 6px;}
+  .club-table th{font-size:0.62rem;letter-spacing:0.03em;}
+  .club-table th:nth-child(1),.club-table td:nth-child(1){width:31%;}
+  .club-table th:nth-child(2),.club-table td:nth-child(2){width:15%;}
+  .club-table th:nth-child(3),.club-table td:nth-child(3){width:27%;display:table-cell;}
+  .club-table th:nth-child(4),.club-table td:nth-child(4){width:27%;}
+  .club-table td{font-size:0.72rem;}
+  .date-cell .dn{font-size:0.95rem;line-height:1.05;}
+  .date-cell .dd{font-size:0.58rem;}
+  .count-pill{font-size:0.68rem;gap:3px;white-space:normal;line-height:1.25;}
+  .register-btn{font-size:0.68rem;padding:8px 9px;white-space:nowrap;}
 }
 
 /* WALL OF FAME */
